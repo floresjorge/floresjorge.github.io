@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-18T11:55:06.547657+00:00",
+  "fecha_actualizacion": "2026-12-18T21:31:13.786194+00:00",
   "total_anuncios": 24,
   "anuncios_filtrados": 0,
   "fuentes_utilizadas": [
@@ -8,7 +8,7 @@
   ],
   "zona_objetivo": "Guadalajara Centro",
   "precio_maximo": 20000,
-  "tiempo_ejecucion_segundos": 0.03,
+  "tiempo_ejecucion_segundos": 0.04,
   "errores": [],
   "advertencias": []
 }
